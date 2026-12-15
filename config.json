@@ -1,6 +1,6 @@
 {
-  "serverHost": "example.aternos.me",
-  "serverPort": 12345,
-  "botUsername": "MyBot",
+  "serverHost": "https://github.com/bisatshio-collab/MyAFKBot1",
+  "serverPort": 50006,
+  "botUsername": "TriSMP_BOT",
   "botChunk": 1
 }
